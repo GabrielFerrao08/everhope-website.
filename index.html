@@ -95,6 +95,10 @@
     textarea{min-height:95px;resize:vertical}
     .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
     .fine{font-size:10px;color:#87948e;margin:12px 0 0}
+    .form-embed{min-width:0;background:#fff;border:1px solid var(--line);border-radius:22px;padding:12px;box-shadow:var(--shadow);overflow:hidden}
+    .form-embed iframe{display:block;width:100%;max-width:100%;min-height:1100px;border:0;border-radius:14px;background:#fff}
+    .form-embed .fine{padding:0 12px 8px}
+    .form-embed a{color:var(--navy);text-decoration:underline}
     footer{background:#122b34;color:#dbe3df;padding:35px 0}
     .footer-inner{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
     footer .brand{color:#fff}
@@ -204,23 +208,21 @@
         <div>
           <div class="eyebrow">Faça parte da pesquisa</div>
           <h2>Conte um pouco sobre seus planos.</h2>
-          <p>Estamos formando uma lista de pessoas interessadas em construir uma vida na Irlanda. O formulário abaixo é uma demonstração: para receber respostas de verdade, ele precisará ser conectado a uma ferramenta de formulários ou CRM antes da publicação.</p>
-          <p><strong>Sem compromisso.</strong> Queremos entender suas necessidades para desenvolver uma solução útil.</p>
+          <p>Estamos conhecendo pessoas que planejam viver na Irlanda e querem acompanhar a construção da Everhope. Responda ao formulário para demonstrar seu interesse e receber novidades sobre o projeto.</p>
+          <p><strong>Sem compromisso.</strong> Sua participação ajuda a entender necessidades reais e desenvolver uma iniciativa mais útil.</p>
         </div>
-        <form id="interestForm">
-          <div class="form-row">
-            <div><label for="name">Seu nome</label><input id="name" name="name" placeholder="Como podemos te chamar?" required></div>
-            <div><label for="email">E-mail</label><input id="email" name="email" type="email" placeholder="voce@email.com" required></div>
-          </div>
-          <label for="timing">Quando pensa em se mudar?</label>
-          <select id="timing" name="timing" required>
-            <option value="">Selecione uma opção</option><option>Nos próximos 6 meses</option><option>Entre 6 e 12 meses</option><option>Daqui a mais de 1 ano</option><option>Ainda estou pesquisando</option>
-          </select>
-          <label for="biggest">Qual é sua maior dúvida ou dificuldade hoje?</label>
-          <textarea id="biggest" name="biggest" placeholder="Conte brevemente o que mais preocupa você..."></textarea>
-          <button class="btn" type="submit">Enviar interesse ↗</button>
-          <p class="fine" id="formMessage">Ao enviar, você concorda em compartilhar esses dados para contato sobre a pesquisa da Everhope. Configure uma política de privacidade antes de publicar o formulário.</p>
-        </form>
+        <div class="form-embed" aria-label="Formulário Quero fazer parte da Everhope">
+          <iframe
+            src="https://docs.google.com/forms/d/e/1FAIpQLSdnsDslxX4mfcZu-bZvXdfMo6SZ0RDlACf4LAUyaAgEHNSMng/viewform?embedded=true"
+            title="Quero fazer parte da Everhope"
+            width="100%"
+            height="1500"
+            frameborder="0"
+            marginheight="0"
+            marginwidth="0"
+            loading="lazy">Carregando formulário…</iframe>
+          <p class="fine">Se o formulário não aparecer, <a href="https://forms.gle/D5yhtbWU8BB1VsuaA" target="_blank" rel="noopener">abra-o diretamente nesta página</a>.</p>
+        </div>
       </div>
     </section>
   </main>
@@ -234,12 +236,6 @@
       <div class="disclaimer">Everhope é um projeto em fase de pesquisa e validação. As áreas apresentadas descrevem uma visão de desenvolvimento e não representam, neste momento, oferta ou garantia de serviços. Nome e identidade visual provisórios, sujeitos à verificação jurídica.</div>
     </div>
   </footer>
-  <script>
-    document.getElementById('interestForm').addEventListener('submit', function(e){
-      e.preventDefault();
-      document.getElementById('formMessage').textContent = 'Obrigado pelo interesse! Este formulário é apenas uma demonstração e ainda não transmite seus dados. Antes de publicar, conecte-o a um serviço de formulários.';
-      document.getElementById('formMessage').style.color = '#55745e';
-    });
-  </script>
+
 </body>
 </html>
