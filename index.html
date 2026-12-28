@@ -70,15 +70,23 @@
     .card p{font-size:13px;color:var(--muted);margin:0}
     .card-more{display:inline-block;margin-top:17px;font-size:11px;font-weight:700;color:var(--navy)}
     a.card{display:block;transition:.2s}a.card:hover{transform:translateY(-3px);box-shadow:0 16px 38px rgba(25,55,68,.10)}
+
     .journey{background:var(--cream)}
-    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
-    .step{padding:10px 25px 10px 0;position:relative}
-    .step-num{font:700 12px Manrope;color:#a18149;letter-spacing:.1em;margin-bottom:22px}
-    .step h3{font-size:19px;margin-bottom:10px}
-    .step p{font-size:13px;color:var(--muted);max-width:220px}
-    .step:before{content:"";height:1px;background:#c8c9bb;position:absolute;top:39px;left:34px;right:18px}
-    .step:last-child:before{display:none}
-    .step-num span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1px solid #c5a66c;background:var(--cream);position:relative;z-index:1;margin-right:10px}
+    .journey-head{max-width:720px;margin-bottom:42px}
+    .journey-phases{display:grid;grid-template-columns:1.2fr 1fr .82fr;gap:16px;align-items:stretch}
+    .journey-phase{background:rgba(255,255,255,.68);border:1px solid rgba(25,55,68,.10);border-radius:22px;padding:24px 22px;box-shadow:0 12px 34px rgba(25,55,68,.045)}
+    .phase-heading{display:flex;align-items:center;gap:13px;padding-bottom:19px;border-bottom:1px solid var(--line);margin-bottom:19px}
+    .phase-heading>span{display:grid;place-items:center;flex:0 0 39px;height:39px;border-radius:50%;background:var(--navy);color:#fff;font:700 13px Manrope}
+    .phase-heading small{display:block;color:#8a744d;font-size:9px;letter-spacing:.13em;font-weight:700;margin-bottom:3px}
+    .phase-heading h3{font-size:17px;margin:0}
+    .phase-stages{display:grid;gap:17px}
+    .journey-stage{display:grid;grid-template-columns:30px 1fr;gap:11px;align-items:start}
+    .stage-number{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid #c6a66b;color:#8a744d;font:700 10px Manrope}
+    .journey-stage h4{font:700 15px Manrope;color:var(--navy);margin:1px 0 5px}
+    .journey-stage p{font-size:12px;line-height:1.55;color:var(--muted);margin:0}
+    .journey-note{max-width:850px;margin:24px auto 0;text-align:center;color:var(--muted);font-size:11px}
+    @media(max-width:900px){.journey-phases{grid-template-columns:1fr 1fr}.journey-phase-last{grid-column:1/-1}.journey-phase-last .phase-stages{grid-template-columns:1fr}}
+    @media(max-width:650px){.journey-phases{grid-template-columns:1fr;gap:12px}.journey-phase-last{grid-column:auto}.journey-phase{padding:21px 19px}.journey-head{margin-bottom:28px}}
     .community{background:var(--navy);color:#fff;position:relative;overflow:hidden}
     .community h2{color:#fff;font-size:clamp(32px,4vw,48px);margin:15px 0}
     .community p{color:#c5d1cc;max-width:550px}
@@ -181,17 +189,35 @@
 
     <section class="journey" id="jornada">
       <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">Como pensamos a jornada</div>
-          <h2>Da primeira ideia à vida nova.</h2>
-          <p>Uma experiência que acompanha diferentes momentos da mudança — sem promessas fáceis ou soluções iguais para todos.</p>
+        <div class="section-head journey-head">
+          <div class="eyebrow">Como funciona</div>
+          <h2>Sua jornada. Nosso acompanhamento.</h2>
+          <p>Uma jornada, diferentes etapas e um só lugar para encontrar apoio. A Everhope conecta informações, pessoas e serviços para ajudar você a construir uma nova vida em outro país.</p>
         </div>
-        <div class="steps">
-          <div class="step"><div class="step-num"><span>01</span> ANTES DE PARTIR</div><h3>Preparar</h3><p>Organizar objetivos, dúvidas, documentos e próximos passos.</p></div>
-          <div class="step"><div class="step-num"><span>02</span> PLANEJAR</div><h3>Conectar</h3><p>Identificar informações, serviços e parceiros adequados às necessidades.</p></div>
-          <div class="step"><div class="step-num"><span>03</span> CHEGAR</div><h3>Estabelecer</h3><p>Entender as prioridades práticas dos primeiros dias e semanas.</p></div>
-          <div class="step"><div class="step-num"><span>04</span> CONSTRUIR</div><h3>Integrar</h3><p>Criar vínculos, descobrir oportunidades e desenvolver uma rotina.</p></div>
+        <div class="journey-phases">
+          <article class="journey-phase">
+            <div class="phase-heading"><span>01</span><div><small>ANTES DA MUDANÇA</small><h3>Preparar o caminho</h3></div></div>
+            <div class="phase-stages">
+              <div class="journey-stage"><span class="stage-number">01</span><div><h4>Descoberta</h4><p>Explore possibilidades, entenda suas opções e descubra por onde começar.</p></div></div>
+              <div class="journey-stage"><span class="stage-number">02</span><div><h4>Planejamento</h4><p>Organize seus objetivos, expectativas, recursos e próximos passos.</p></div></div>
+              <div class="journey-stage"><span class="stage-number">03</span><div><h4>Preparação</h4><p>Conheça os recursos, serviços e profissionais que podem apoiar sua mudança.</p></div></div>
+            </div>
+          </article>
+          <article class="journey-phase">
+            <div class="phase-heading"><span>02</span><div><small>A NOVA VIDA COMEÇA</small><h3>Chegar e se adaptar</h3></div></div>
+            <div class="phase-stages">
+              <div class="journey-stage"><span class="stage-number">04</span><div><h4>Chegada</h4><p>Encontre informações e apoio para organizar os primeiros passos no novo país.</p></div></div>
+              <div class="journey-stage"><span class="stage-number">05</span><div><h4>Adaptação</h4><p>Construa sua rotina, conheça recursos locais e descubra novas oportunidades.</p></div></div>
+            </div>
+          </article>
+          <article class="journey-phase journey-phase-last">
+            <div class="phase-heading"><span>03</span><div><small>CONSTRUINDO O FUTURO</small><h3>Criar novas conexões</h3></div></div>
+            <div class="phase-stages">
+              <div class="journey-stage"><span class="stage-number">06</span><div><h4>Pertencimento</h4><p>Crie vínculos, compartilhe experiências e construa sua nova história.</p></div></div>
+            </div>
+          </article>
         </div>
+        <p class="journey-note">A jornada pode ser diferente para cada pessoa. A Everhope está em desenvolvimento e trabalha para construir uma rede de orientação, conexões e parceiros especializados.</p>
       </div>
     </section>
 
