@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Everhope — orientação, conexões e apoio para quem planeja construir uma nova vida em outro país. Começando pela Irlanda.">
+  <meta name="description" content="Everhope — orientação, conexões e apoio para brasileiros que planejam construir uma vida na Irlanda.">
   <meta name="theme-color" content="#193744">
-  <title>Everhope — Uma nova história começa em qualquer lugar.</title>
+  <title>Everhope — Realize seus planos. Construa seu futuro.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -28,7 +28,7 @@
     .mark:after{content:"";position:absolute;left:0;bottom:2px;width:37px;height:17px;background:linear-gradient(145deg,var(--navy) 0 54%,var(--sage) 55%);clip-path:polygon(0 100%,34% 0,65% 42%,100% 100%)}
     .nav-links{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:600;color:#4c615d}
     .nav-links a:hover{color:var(--navy)}
-    .btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:12px 18px;background:var(--navy);color:#fff;font-weight:700;font-size:13px;letter-spacing:.01em;transition:.2s;cursor:pointer}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:14px 21px;background:var(--navy);color:#fff;font-weight:700;font-size:13px;letter-spacing:.01em;transition:.2s;cursor:pointer}
     .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(25,55,68,.2)}
     .btn.gold{background:var(--gold);color:#182f35}
     .menu{display:none;background:none;border:0;color:var(--navy);font-size:25px}
@@ -37,7 +37,7 @@
     .eyebrow{display:inline-flex;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:.18em;font-size:10px;font-weight:700;color:#71877b}
     .eyebrow:before{content:"";width:26px;height:1px;background:var(--gold)}
     h1,h2,h3{font-family:Manrope,sans-serif;letter-spacing:-.045em;color:var(--navy);line-height:1.08;margin:0}
-    h1{font-size:clamp(40px,4.3vw,56px);font-weight:700;margin:22px 0;max-width:610px}
+    h1{font-size:clamp(42px,5.7vw,70px);font-weight:700;margin:22px 0}
     h1 em{font-style:normal;color:#78927e}
     .hero-copy{max-width:520px;font-size:17px;color:#61716c;margin:0 0 28px}
     .hero-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
@@ -68,25 +68,15 @@
     .card-icon{width:43px;height:43px;border-radius:14px;background:#edf1e9;color:var(--navy);display:grid;place-items:center;font-size:20px;margin-bottom:25px}
     .card h3{font-size:18px;letter-spacing:-.03em;margin-bottom:10px}
     .card p{font-size:13px;color:var(--muted);margin:0}
-    .card-more{display:inline-block;margin-top:17px;font-size:11px;font-weight:700;color:var(--navy)}
-    a.card{display:block;transition:.2s}a.card:hover{transform:translateY(-3px);box-shadow:0 16px 38px rgba(25,55,68,.10)}
-
     .journey{background:var(--cream)}
-    .journey-head{max-width:720px;margin-bottom:42px}
-    .journey-phases{display:grid;grid-template-columns:1.2fr 1fr .82fr;gap:16px;align-items:stretch}
-    .journey-phase{background:rgba(255,255,255,.68);border:1px solid rgba(25,55,68,.10);border-radius:22px;padding:24px 22px;box-shadow:0 12px 34px rgba(25,55,68,.045)}
-    .phase-heading{display:flex;align-items:center;gap:13px;padding-bottom:19px;border-bottom:1px solid var(--line);margin-bottom:19px}
-    .phase-heading>span{display:grid;place-items:center;flex:0 0 39px;height:39px;border-radius:50%;background:var(--navy);color:#fff;font:700 13px Manrope}
-    .phase-heading small{display:block;color:#8a744d;font-size:9px;letter-spacing:.13em;font-weight:700;margin-bottom:3px}
-    .phase-heading h3{font-size:17px;margin:0}
-    .phase-stages{display:grid;gap:17px}
-    .journey-stage{display:grid;grid-template-columns:30px 1fr;gap:11px;align-items:start}
-    .stage-number{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid #c6a66b;color:#8a744d;font:700 10px Manrope}
-    .journey-stage h4{font:700 15px Manrope;color:var(--navy);margin:1px 0 5px}
-    .journey-stage p{font-size:12px;line-height:1.55;color:var(--muted);margin:0}
-    .journey-note{max-width:850px;margin:24px auto 0;text-align:center;color:var(--muted);font-size:11px}
-    @media(max-width:900px){.journey-phases{grid-template-columns:1fr 1fr}.journey-phase-last{grid-column:1/-1}.journey-phase-last .phase-stages{grid-template-columns:1fr}}
-    @media(max-width:650px){.journey-phases{grid-template-columns:1fr;gap:12px}.journey-phase-last{grid-column:auto}.journey-phase{padding:21px 19px}.journey-head{margin-bottom:28px}}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+    .step{padding:10px 25px 10px 0;position:relative}
+    .step-num{font:700 12px Manrope;color:#a18149;letter-spacing:.1em;margin-bottom:22px}
+    .step h3{font-size:19px;margin-bottom:10px}
+    .step p{font-size:13px;color:var(--muted);max-width:220px}
+    .step:before{content:"";height:1px;background:#c8c9bb;position:absolute;top:39px;left:34px;right:18px}
+    .step:last-child:before{display:none}
+    .step-num span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1px solid #c5a66c;background:var(--cream);position:relative;z-index:1;margin-right:10px}
     .community{background:var(--navy);color:#fff;position:relative;overflow:hidden}
     .community h2{color:#fff;font-size:clamp(32px,4vw,48px);margin:15px 0}
     .community p{color:#c5d1cc;max-width:550px}
@@ -105,15 +95,15 @@
     .contact-points i{width:25px;height:25px;display:grid;place-items:center;border-radius:50%;background:#e1e9df;color:var(--navy);font-style:normal;font-weight:700}
     .form-shell{min-width:0;background:rgba(255,255,255,.88);border:1px solid rgba(25,55,68,.12);border-radius:28px;padding:25px;box-shadow:0 28px 80px rgba(19,49,58,.13);position:relative;overflow:hidden}
     .form-shell:before{content:"";position:absolute;top:0;left:25px;right:25px;height:4px;border-radius:0 0 8px 8px;background:linear-gradient(90deg,var(--navy),var(--sage),var(--gold))}
-    .form-shell-head{padding:8px 8px 18px;border-bottom:1px solid var(--line);margin-bottom:18px}
+    .form-shell-head{padding:8px 8px 14px;border-bottom:1px solid var(--line);margin-bottom:14px}
     .form-kicker{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#829184;font-weight:700}
     .form-shell-head h3{font-size:22px;margin:7px 0 5px}
-    .form-shell-head p{font-size:12px;color:#788780;margin:0}
+    .form-shell-head p{font-size:13px;color:#788780;margin:7px 0 0;max-width:520px}
     .form-embed{min-width:0;border-radius:17px;overflow:hidden;background:#f8f8f5;border:1px solid rgba(25,55,68,.08)}
     .form-embed iframe{display:block;width:100%;max-width:100%;height:1650px;border:0;background:#fff}
     .form-fallback{font-size:11px;color:#87948e;margin:15px 8px 2px}
     .form-fallback a{color:var(--navy);font-weight:700;text-decoration:underline;text-underline-offset:3px}
-    .fine{font-size:10px;color:#87948e;margin:12px 0 0}
+    .fine{font-size:10px!important;color:#87948e!important;margin:10px 0 0!important}
     footer{background:#122b34;color:#dbe3df;padding:35px 0}
     .footer-inner{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
     footer .brand{color:#fff}
@@ -130,9 +120,9 @@
       <a class="brand" href="#inicio" aria-label="Everhope início"><span class="mark"></span>EVERHOPE</a>
       <button class="menu" aria-label="Abrir menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
       <div class="nav-links">
-        <a href="#sobre">Sobre</a><a href="#ecossistema">Ecossistema</a><a href="#jornada">Como funciona</a><a href="informacoes.html">Informações</a><a href="parceiros.html">Parceiros</a><a href="#contato">Contato</a>
+        <a href="#sobre">Sobre</a><a href="#ecossistema">Ecossistema</a><a href="#jornada">Como funciona</a><a href="#contato">Contato</a>
       </div>
-      <a class="btn nav-cta" href="#contato">Quero fazer parte</a>
+      <a class="btn nav-cta" href="#contato">Comece sua jornada</a>
     </nav>
   </div>
 
@@ -141,13 +131,13 @@
       <div class="container hero-grid">
         <div>
           <div class="eyebrow">Um novo capítulo começa aqui</div>
-          <h1>Uma nova vida<br>em outro país não precisa<br><em>ser uma jornada solitária.</em></h1>
-          <p class="hero-copy">A proposta da Everhope é conectar informações, profissionais independentes e pessoas para apoiar diferentes etapas de uma mudança internacional. Começamos pela Irlanda.</p>
+          <h1>Realize seus planos.<br><em>Construa seu futuro.</em></h1>
+          <p class="hero-copy">Planejar uma vida em outro país envolve muitas decisões. A Everhope nasce para conectar informação, pessoas e serviços ao longo dessa jornada — começando pela Irlanda.</p>
           <div class="hero-actions">
-            <a class="btn" href="#contato">Quero fazer parte <span aria-hidden="true">&nbsp;↗</span></a>
+            <a class="btn" href="#contato">Tenho interesse <span aria-hidden="true">&nbsp;↗</span></a>
             <a class="text-link" href="#ecossistema">Conheça nossa proposta ↓</a>
           </div>
-          <p class="hero-note">Começando pela Irlanda. Estamos ouvindo brasileiros que consideram essa mudança para entender necessidades reais antes de desenvolver os serviços.</p>
+          <p class="hero-note">Estamos ouvindo pessoas que planejam viver na Irlanda. Faça parte dessa primeira etapa.</p>
         </div>
         <div class="visual" aria-label="Ilustração abstrata de um novo horizonte">
           <div class="sun"></div><div class="star">✦</div>
@@ -160,13 +150,13 @@
     <div class="trust-strip"><div class="container trust-inner">
       <span><i class="dot"></i> Planejamento com clareza</span>
       <span><i class="dot"></i> Conexões relevantes</span>
-      <span><i class="dot"></i> Visão de apoio ao longo da jornada</span>
+      <span><i class="dot"></i> Apoio ao longo da jornada</span>
     </div></div>
 
     <section id="sobre">
       <div class="container intro-grid">
         <div class="intro-big">Mudar de país é mais do que comprar uma passagem. É começar a construir uma nova vida.</div>
-        <div class="intro-text">A Everhope é uma iniciativa em desenvolvimento para apoiar pessoas que planejam construir uma vida em outro país. Nossa visão é reunir informação, orientação, conexões com profissionais independentes e comunidade em uma experiência mais clara, conectada e humana. A Irlanda é o primeiro mercado que estamos estudando.<br><br>Neste primeiro momento, estamos pesquisando as necessidades reais de quem deseja fazer essa mudança. Sua experiência pode ajudar a construir algo melhor.</div>
+        <div class="intro-text">A Everhope é uma iniciativa em desenvolvimento para ajudar brasileiros a organizar os próximos passos de uma mudança para a Irlanda. Queremos reunir orientação, parceiros especializados e comunidade em uma experiência mais simples, conectada e humana.<br><br>Neste primeiro momento, estamos pesquisando as necessidades reais de quem deseja fazer essa mudança. Sua experiência pode ajudar a construir algo melhor.</div>
       </div>
     </section>
 
@@ -178,56 +168,28 @@
           <p>Uma mudança internacional envolve diferentes áreas da vida. Nossa visão é aproximar as peças certas, no momento certo.</p>
         </div>
         <div class="cards">
-          <a class="card" href="planejamento.html" aria-label="Conheça a área de Planejamento"><div class="card-icon">⌖</div><h3>Planejamento</h3><p>Entenda etapas, prioridades e decisões antes de partir.</p><span class="card-more">Conheça as possibilidades ↗</span></a>
-          <a class="card" href="moradia-chegada.html" aria-label="Conheça a área de Moradia e Chegada"><div class="card-icon">⌂</div><h3>Moradia e chegada</h3><p>Descubra recursos e conexões para organizar sua instalação.</p><span class="card-more">Conheça as possibilidades ↗</span></a>
-          <a class="card" href="educacao-carreira.html" aria-label="Conheça a área de Educação e Carreira"><div class="card-icon">↗</div><h3>Educação e carreira</h3><p>Explore caminhos para estudar, trabalhar e desenvolver-se.</p><span class="card-more">Conheça as possibilidades ↗</span></a>
-          <a class="card" href="comunidade.html" aria-label="Conheça a área de Comunidade"><div class="card-icon">◎</div><h3>Comunidade</h3><p>Construa conexões e encontre apoio para se integrar.</p><span class="card-more">Conheça as possibilidades ↗</span></a>
+          <article class="card"><div class="card-icon">⌖</div><h3>Planejamento</h3><p>Entenda etapas, prioridades e decisões antes de partir.</p></article>
+          <article class="card"><div class="card-icon">⌂</div><h3>Moradia e chegada</h3><p>Descubra recursos e conexões para organizar sua instalação.</p></article>
+          <article class="card"><div class="card-icon">↗</div><h3>Educação e carreira</h3><p>Explore caminhos para estudar, trabalhar e desenvolver-se.</p></article>
+          <article class="card"><div class="card-icon">◎</div><h3>Comunidade</h3><p>Construa conexões e encontre apoio para se integrar.</p></article>
         </div>
         <p class="fine">Estas áreas representam a visão futura da Everhope. Serviços, parceiros e disponibilidade ainda estão em fase de pesquisa e validação.</p>
       </div>
     </section>
 
-    <section class="operating-model" id="como-atuamos" style="background:#fbfaf6;padding:58px 0">
-      <div class="container" style="max-width:900px">
-        <div class="eyebrow">Como a Everhope pretende atuar</div>
-        <h2 style="font:700 clamp(28px,4vw,40px)/1.12 Manrope;color:#193744;letter-spacing:-.04em;margin:12px 0">Conectar, orientar e acompanhar — com papéis claros.</h2>
-        <p style="color:#687873;max-width:780px">A Everhope pretende ajudar a organizar a jornada, oferecer informação geral, entender necessidades e aproximar cada pessoa de profissionais e organizações independentes. Quando houver um serviço especializado, sua execução, contrato e responsabilidade serão do respectivo prestador.</p>
-        <p style="color:#687873;max-width:780px"><strong>O que isso significa:</strong> a Everhope não substitui advogados, consultores migratórios habilitados, instituições de ensino, empregadores, imobiliárias ou outros prestadores. Não garante vistos, empregos, matrículas, imóveis ou resultados. A rede e os serviços ainda estão em pesquisa e validação.</p>
-        <a class="text-link" href="informacoes.html">Consulte a Central de Informação sobre a Irlanda ↗</a>
-      </div>
-    </section>
-
     <section class="journey" id="jornada">
       <div class="container">
-        <div class="section-head journey-head">
-          <div class="eyebrow">Como funciona</div>
-          <h2>Uma jornada. Diferentes formas de apoio.</h2>
-          <p>Uma jornada, diferentes etapas e conexões relevantes em cada momento. A proposta da Everhope é ajudar você a organizar decisões, encontrar informações e identificar profissionais independentes adequados às suas necessidades.</p>
+        <div class="section-head">
+          <div class="eyebrow">Como pensamos a jornada</div>
+          <h2>Da primeira ideia à vida nova.</h2>
+          <p>Uma experiência que acompanha diferentes momentos da mudança — sem promessas fáceis ou soluções iguais para todos.</p>
         </div>
-        <div class="journey-phases">
-          <article class="journey-phase">
-            <div class="phase-heading"><span>01</span><div><small>ANTES DA MUDANÇA</small><h3>Preparar o caminho</h3></div></div>
-            <div class="phase-stages">
-              <div class="journey-stage"><span class="stage-number">01</span><div><h4>Descoberta</h4><p>Explore possibilidades, entenda suas opções e descubra por onde começar.</p></div></div>
-              <div class="journey-stage"><span class="stage-number">02</span><div><h4>Planejamento</h4><p>Organize seus objetivos, expectativas, recursos e próximos passos.</p></div></div>
-              <div class="journey-stage"><span class="stage-number">03</span><div><h4>Preparação</h4><p>Conheça os recursos, serviços e profissionais que podem apoiar sua mudança.</p></div></div>
-            </div>
-          </article>
-          <article class="journey-phase">
-            <div class="phase-heading"><span>02</span><div><small>A NOVA VIDA COMEÇA</small><h3>Chegar e se adaptar</h3></div></div>
-            <div class="phase-stages">
-              <div class="journey-stage"><span class="stage-number">04</span><div><h4>Chegada</h4><p>Encontre informações e apoio para organizar os primeiros passos no novo país.</p></div></div>
-              <div class="journey-stage"><span class="stage-number">05</span><div><h4>Adaptação</h4><p>Construa sua rotina, conheça recursos locais e descubra novas oportunidades.</p></div></div>
-            </div>
-          </article>
-          <article class="journey-phase journey-phase-last">
-            <div class="phase-heading"><span>03</span><div><small>CONSTRUINDO O FUTURO</small><h3>Criar novas conexões</h3></div></div>
-            <div class="phase-stages">
-              <div class="journey-stage"><span class="stage-number">06</span><div><h4>Pertencimento</h4><p>Crie vínculos, compartilhe experiências e construa sua nova história.</p></div></div>
-            </div>
-          </article>
+        <div class="steps">
+          <div class="step"><div class="step-num"><span>01</span> ANTES DE PARTIR</div><h3>Preparar</h3><p>Organizar objetivos, dúvidas, documentos e próximos passos.</p></div>
+          <div class="step"><div class="step-num"><span>02</span> PLANEJAR</div><h3>Conectar</h3><p>Identificar informações, serviços e parceiros adequados às necessidades.</p></div>
+          <div class="step"><div class="step-num"><span>03</span> CHEGAR</div><h3>Estabelecer</h3><p>Entender as prioridades práticas dos primeiros dias e semanas.</p></div>
+          <div class="step"><div class="step-num"><span>04</span> CONSTRUIR</div><h3>Integrar</h3><p>Criar vínculos, descobrir oportunidades e desenvolver uma rotina.</p></div>
         </div>
-        <p class="journey-note">A jornada pode ser diferente para cada pessoa. A Everhope está em desenvolvimento e trabalha para construir uma rede de orientação, conexões e parceiros especializados.</p>
       </div>
     </section>
 
@@ -235,8 +197,8 @@
       <div class="container community-grid">
         <div>
           <div class="eyebrow">Estamos começando</div>
-          <h2>Uma nova história não precisa ser construída sozinha.</h2>
-          <p>Neste primeiro momento, queremos ouvir brasileiros que consideram viver na Irlanda: o que preocupa, o que parece confuso e que tipo de apoio faria diferença.</p>
+          <h2>Uma nova história não precisa ser construída sozinho.</h2>
+          <p>Queremos ouvir brasileiros que consideram viver na Irlanda: o que preocupa, o que parece confuso e que tipo de apoio faria diferença.</p>
           <a class="btn gold" href="#contato">Compartilhe seu interesse ↗</a>
         </div>
         <div class="quote-card">
@@ -251,7 +213,7 @@
         <div class="contact-copy">
           <div class="eyebrow">Faça parte da pesquisa</div>
           <h2>O próximo capítulo começa com uma conversa.</h2>
-          <p>Estamos conhecendo brasileiros que consideram viver na Irlanda e querem contribuir com a construção da Everhope. Conte um pouco sobre seus planos e ajude a orientar o que vamos desenvolver.</p>
+          <p>Estamos conhecendo brasileiros que planejam viver na Irlanda e querem acompanhar a construção da Everhope. Conte um pouco sobre seus planos e ajude a orientar o que vamos construir.</p>
           <p><strong>Sem compromisso.</strong> Sua participação ajuda a entender necessidades reais e desenvolver uma iniciativa mais útil.</p>
           <div class="contact-points">
             <span><i>✓</i> Compartilhe seus planos</span>
@@ -259,11 +221,10 @@
             <span><i>✓</i> Acompanhe a construção</span>
           </div>
         </div>
-        <div class="form-shell" aria-label="Formulário Quero fazer parte da Everhope">
+        <div class="form-shell" aria-label="Pesquisa inicial da Everhope">
           <div class="form-shell-head">
-            <div class="form-kicker">Everhope · Comunidade</div>
-            <h3>Quero fazer parte da Everhope</h3>
-            <p>Preencha seus dados para participar desta primeira etapa.</p>
+            <div class="form-kicker">Everhope · Pesquisa inicial</div>
+            <p>Leva poucos minutos. Suas respostas ajudam a orientar o desenvolvimento do projeto.</p>
             <p class="fine">Ao enviar suas respostas, você declara ter lido a <a href="privacidade.html" target="_blank" rel="noopener" style="color:var(--navy);text-decoration:underline">Política de Privacidade</a>.</p>
           </div>
           <div class="form-embed">
@@ -287,7 +248,7 @@
     <div class="container">
       <div class="footer-inner">
         <div><a class="brand" href="#inicio"><span class="mark"></span>EVERHOPE</a><p>A new chapter. Together.</p></div>
-        <div class="footer-links"><a href="#sobre">Sobre</a><a href="#ecossistema">Ecossistema</a><a href="informacoes.html">Central de Informação</a><a href="parceiros.html">Parceiros</a><a href="#contato">Contato</a><a href="privacidade.html">Privacidade</a></div>
+        <div class="footer-links"><a href="#sobre">Sobre</a><a href="#ecossistema">Ecossistema</a><a href="#contato">Contato</a><a href="privacidade.html">Privacidade</a></div>
       </div>
       <div class="disclaimer">Everhope é um projeto em fase de pesquisa e validação. As áreas apresentadas descrevem uma visão de desenvolvimento e não representam, neste momento, oferta ou garantia de serviços. Nome e identidade visual provisórios, sujeitos à verificação jurídica.</div>
     </div>
