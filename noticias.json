@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-31T07:16:40.979727+00:00",
+  "updated_at": "2027-01-01T07:18:29.003965+00:00",
   "items": [
+    {
+      "title": "Contact Employment Permits",
+      "url": "https://www.enterprise.gov.ie/en/contact-us/employment-permits/",
+      "date": ""
+    },
     {
       "title": "Ministers Jim O’Callaghan and Colm Brophy welcome successful first six months of landmark international protection reforms",
       "url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/press-releases/ministers-jim-ocallaghan-and-colm-brophy-welcome-successful-first-six-months-of-landmark-international-protection-reforms/",
@@ -9,11 +14,6 @@
     {
       "title": "Department of Justice, Home Affairs and Migration",
       "url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/",
-      "date": ""
-    },
-    {
-      "title": "Contact Employment Permits",
-      "url": "https://www.enterprise.gov.ie/en/contact-us/employment-permits/",
       "date": ""
     }
   ]
